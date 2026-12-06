@@ -1,6 +1,6 @@
 # Guessing Game (Java Swing)
 
-A desktop guessing game inspired by the social media trend where players try to guess a secret number. You can play against a bot or against a friend, in two different modes.
+A desktop guessing game inspired by the social media trend where players try to guess a secret number. You can play against the computer or against a friend, in two different modes.
 
 ## Game Modes
 
