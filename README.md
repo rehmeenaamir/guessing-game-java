@@ -12,7 +12,7 @@ A desktop guessing game inspired by the social media trend where players try to 
 
 **Guessing styles**
 - **Higher / Lower:** after each guess, you are told whether the secret number is higher or lower.
-- **Digit mode:** you guess the digits of the number. Green means the right digit in the right spot, and amber means the right digit in the wrong spot.s.
+- **Digit mode:** you guess the digits of the number. Green means the right digit in the right spot, and amber means the right digit in the wrong spot.
 
 ## Features
 
