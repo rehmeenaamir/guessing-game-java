@@ -5,12 +5,14 @@ A desktop guessing game inspired by the social media trend where players try to 
 ## Game Modes
 
 **Play options**
-- **Player vs Bot:** the computer picks a secret number and you try to guess it.
-- **Player vs Player:** each player sets a secret number and tries to guess the other's.
+- **One Player:** play against the computer, which picks a secret number.
+- **Two Player:** two players on the same device, in two variations:
+  - **Shared secret:** one secret number, and both players take turns guessing it.
+  - **Set for each other:** each player sets a secret number for the other to guess.
 
 **Guessing styles**
 - **Higher / Lower:** after each guess, you are told whether the secret number is higher or lower.
-- **Digit mode:** you guess the number digit by digit, and get feedback on the digits.
+- **Digit mode:** you guess the digits of the number. Green means the right digit in the right spot, and amber means the right digit in the wrong spot.s.
 
 ## Features
 
