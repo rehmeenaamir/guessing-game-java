@@ -35,11 +35,23 @@ A desktop guessing game inspired by the social media trend where players try to 
 
 ## Screenshots
 
-(Add your screenshots here, for example:)
+### Main Menu
+![Main menu](menu.png)
 
-![Main menu](screenshots/menu.png)
-![Gameplay](screenshots/gameplay.png)
-![Leaderboard](screenshots/leaderboard.png)
+### Choose Mode
+![Choose mode](player.png)
+
+### Higher or Lower
+![Higher or Lower](higher-lower.png)
+
+### Digit Mode
+![Digit mode](digit-guess.png)
+
+### Win Screen
+![Win screen](win-panel.png)
+
+### Leaderboard
+![Leaderboard](leaderboard.png)
 
 ## What I Learned
 
